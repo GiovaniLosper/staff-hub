@@ -24,7 +24,7 @@ A small office system: daily sign-in, leave requests with department-head approv
 This is a demo, not a secure system. There are no passwords, and data lives in one browser, so people on different computers do not share it. Real use would need a server with proper sign-in.
 
 ## Code
-`core.js` holds the rules (`npm test`, Node 18 or newer). `app.js` is the React interface, written without a build step.
+See the [walkthrough](docs/WALKTHROUGH.md). `core.js` holds the rules (`npm test`, Node 18 or newer). `app.js` is the React interface, written without a build step.
 
 ## Credits
 
